@@ -1,0 +1,197 @@
+* {
+     box-sizing: border-box; 
+}
+html,body{
+    height: 100%;
+    margin: 0px;
+    padding: 0px;
+    
+}
+body {
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  height: 100%;
+}
+
+#tituloPrincipal {
+  text-align: center;
+  color: #333333;
+  margin: 20px 0;
+  text-shadow:  0 1px 2px #333333;;
+}
+
+#formBuscador {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 20px 10px;
+}
+
+#buscador {
+  flex: 1;                      
+  min-width: 140px;
+  height: 36px;
+  background-color:#ffffff;
+  color: #333333;
+  border: none;
+  border-radius: 6px;
+  padding: 0 10px;
+  outline: none;
+  box-shadow: 0 2px 5px #333333;
+}
+
+#buscar,#favoritos,#ultimosBuscados {
+  height: 36px;
+  padding: 0 14px;
+  background-color: #ffffff;
+  color: #333333;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  white-space: nowrap;    
+  box-shadow: 0 2px 5px #333333;   
+}
+#buscador:hover {
+    background-color: #e0e0e0; /* Gris claro */
+    color: #333333;
+}
+#buscar:hover,
+#favoritos:hover,
+#ultimosBuscados:hover {
+  background-color: #e0e0e0; /* Gris claro */
+  color: #333333;
+}
+
+
+main {
+  display: flex;
+  gap: 15px;
+  padding-left: 20px;
+  padding-right: 20px;
+  height: 500px; 
+  box-sizing: border-box;
+}
+#contenedorTarjetaUnica, #contenedorPaginas, #contenedorFavoritoUltimo {
+  background-color: #ffffff;
+  border-radius: 8px;
+  height: 100%;
+  box-shadow: 0 2px 5px #333333;
+}
+#contenedorTarjetaUnica {
+  flex: 1;
+  min-width: 250px;
+}
+
+#contenedorPaginas {
+  flex: 2;
+  min-width: 300px;
+}
+
+#contenedorFavoritoUltimo {
+  flex: 1;
+  min-width: 250px;
+}
+#nombreDelPokemonFicha{
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    color: #333333;
+}
+
+#imagenDelPokemonFicha {
+    display: block;
+    margin: 0 auto 10px auto;
+    max-width: 150px;
+    height: auto;
+    
+}
+#pokemonInfo {
+    color: #333333; 
+    line-height: 1.5;
+    list-style: none;
+    
+}
+
+
+/* Fila título + estrella */
+.fila-ficha {
+    margin-left: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+/* Botón estrella */
+.star-btn {
+  border: none;
+  background: transparent;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+  color: #ABA3A1;   /* color base */
+  padding: 2px 6px;
+  border-radius: 6px;
+}
+.star-btn.is-fav { color: #333333; } /* dorado */
+
+/* Panel de favoritos (derecha) */
+.lista-favs {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+.lista-favs .fav-item {
+  display: grid;
+  grid-template-columns: 40px 1fr;
+  align-items: center;
+  gap: 8px;
+  padding: 6px;
+  margin: 5px;
+  border-radius: 6px;
+  background: rgba(255,255,255,.06);
+  color: #333333;
+  cursor: pointer;
+}
+.lista-favs .fav-item:hover { background: #ABA3A1; }
+.lista-favs .fav-item img {
+     width: 40px;
+   height: 40px; 
+   object-fit: contain;
+
+}
+.lista-favs .vacio { color: #ddd; opacity: .8; padding: 6px; }
+
+
+#tituloFavorito {
+    text-align: center;
+    color:#333333 ;
+    margin-top: 5px;
+    margin-bottom: 10px;
+
+}
+
+.grid {
+     display: grid; grid-template-columns: 
+     repeat(auto-fill, minmax(140px,1fr));
+      gap: 12px; margin: 10px; 
+    }
+.card.mini { 
+    background:#fff9d6;
+     border-radius:8px; 
+     padding:10px;
+      text-align:center; 
+      cursor:pointer;
+     }
+.card.mini img {
+     width:100px;
+      height:100px;
+       object-fit:contain; }
+.paginador { display:flex; justify-content:center; align-items:center; gap:12px; margin:10px 0; }
+.paginador button { padding:6px 12px; border-radius:6px; border:1px solid #ccc; background:#fff; cursor:pointer; }
+.paginador button[disabled]{ opacity:.5; cursor:not-allowed; }

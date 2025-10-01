@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pokédex</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header>
+    <div>
+      <h1 id="tituloPrincipal">Bienvenido Maestro</h1>
+      
+    </div>
+
+    <nav>
+      <form id="formBuscador" role="search" autocomplete="off">
+        <input id="buscador" type="text" placeholder="Buscar Pokémon"/>
+        <input id="buscar" type="submit" value="Buscar"/>
+        <input id="favoritos" type="button" value="Favoritos"/>
+        <input id="ultimosBuscados" type="button" value="Últimos"/>
+      </form>
+    </nav>
+  </header>
+
+  <main>
+    <div id="contenedorTarjetaUnica"></div>
+    <div id="contenedorPaginas"></div>
+    <div id="contenedorFavoritoUltimo"></div>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
